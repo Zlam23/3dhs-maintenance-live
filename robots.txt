@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zlam23.github.io/3dhs-maintenance-live/sitemap.xml

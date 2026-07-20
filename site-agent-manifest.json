@@ -1,0 +1,22 @@
+{
+  "site": "3D Hardscape Solutions LLC",
+  "public_url": "https://zlam23.github.io/3dhs-maintenance-live/",
+  "updated_at": "2026-07-20T09:45:00Z",
+  "pattern_source": "AI Honeycove Framer agent scout, 2026-07-20",
+  "operating_model": {
+    "owner_role": "taste, direction, approvals, publishing authority",
+    "agent_role": "content checklist, SEO metadata, responsive QA, pre-publish receipts",
+    "approval_boundary": "No third-party publishing, DNS, account, payment, client-send, credential, or external-domain mutation without explicit owner approval."
+  },
+  "qa_checks": [
+    "title and meta description present",
+    "canonical URL present",
+    "Open Graph metadata present",
+    "JSON-LD LocalBusiness schema present",
+    "robots.txt and sitemap.xml present",
+    "primary phone CTA present",
+    "service lanes present",
+    "responsive CSS breakpoints present",
+    "hero image asset present"
+  ]
+}
