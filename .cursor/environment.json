@@ -1,0 +1,11 @@
+{
+  "name": "3DHS Static Site",
+  "install": "python3 scripts/qa_static_site.py",
+  "terminals": [
+    {
+      "name": "web",
+      "command": "python3 -m http.server 8000 --bind 0.0.0.0"
+    }
+  ],
+  "ports": [8000]
+}
